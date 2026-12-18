@@ -39,5 +39,5 @@ To run a simulation in Vivado:
 
 ## Planned features
 
-Fall 2026 - UVM testbench rebuild
+Spring 2026 - Top testbench rebuilt in UVM
 
